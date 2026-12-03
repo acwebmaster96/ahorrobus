@@ -1,0 +1,38 @@
+[
+  {
+    "clave": "ABC",
+    "destino": "Ejemplo Destino Uno",
+    "marca": "AU SIERRA",
+    "entero": 10,
+    "nino_inapam": 5,
+    "estudiante": 3,
+    "maestro": 2
+  },
+  {
+    "clave": "DEF",
+    "destino": "Otro Destino de Prueba",
+    "marca": "VOLCANES",
+    "entero": 8,
+    "nino_inapam": 4,
+    "estudiante": 2,
+    "maestro": 1
+  },
+  {
+    "clave": "GHI",
+    "destino": "Destino Sur Ejemplo",
+    "marca": "SUR",
+    "entero": 12,
+    "nino_inapam": 6,
+    "estudiante": 4,
+    "maestro": 3
+  },
+  {
+    "clave": "JKL",
+    "destino": "Texcoco Centro",
+    "marca": "TEXCOCO",
+    "entero": 15,
+    "nino_inapam": 7,
+    "estudiante": 5,
+    "maestro": 4
+  }
+]
