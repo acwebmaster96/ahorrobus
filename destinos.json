@@ -2874,11 +2874,9 @@
     "clave": "TEP",
     "destino": "TEZIUTLAN",
     "marca": "AU SIERRA",
-    "entero": 280,
-    "nino_inapam": null,
-    "estudiante": null,
-    "maestro": 0,
-    "frecuencia": "",
-    "venta_por": ""
+    "entero": 260,
+    "nino_inapam": 130,
+    "estudiante": 130,
+    "maestro": 0
   }
 ]
