@@ -1046,14 +1046,14 @@
   },
   {
     "clave": "null",
-    "destino": "CRUCERO DE IZUCAR",
+    "destino": "CRUCERO I MATAMOROS",
     "marca": "SUR",
-    "entero": null,
-    "nino_inapam": null,
+    "entero": 252,
+    "nino_inapam": 126,
     "estudiante": null,
-    "maestro": 0,
-    "frecuencia": "",
-    "venta_por": ""
+    "maestro": 189,
+    "venta_por": "BOLETO ROSA",
+    "frecuencia": ""
   },
   {
     "clave": "null",
