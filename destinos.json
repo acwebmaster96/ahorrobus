@@ -1,38 +1,2360 @@
 [
   {
-    "clave": "ABC",
-    "destino": "Ejemplo Destino Uno",
-    "marca": "AU SIERRA",
-    "entero": 10,
-    "nino_inapam": 5,
-    "estudiante": 3,
-    "maestro": 2
-  },
-  {
-    "clave": "DEF",
-    "destino": "Otro Destino de Prueba",
-    "marca": "VOLCANES",
-    "entero": 8,
-    "nino_inapam": 4,
-    "estudiante": 2,
-    "maestro": 1
-  },
-  {
-    "clave": "GHI",
-    "destino": "Destino Sur Ejemplo",
-    "marca": "SUR",
-    "entero": 12,
-    "nino_inapam": 6,
-    "estudiante": 4,
-    "maestro": 3
-  },
-  {
-    "clave": "JKL",
-    "destino": "Texcoco Centro",
+    "clave": "APH",
+    "destino": "APAN",
     "marca": "TEXCOCO",
-    "entero": 15,
-    "nino_inapam": 7,
-    "estudiante": 5,
-    "maestro": 4
+    "entero": 151,
+    "nino_inapam": 76,
+    "estudiante": 114,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "APIZACO",
+    "marca": "TEXCOCO",
+    "entero": 187,
+    "nino_inapam": 94,
+    "estudiante": 94,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "ATEMPA",
+    "marca": "TEXCOCO",
+    "entero": 330,
+    "nino_inapam": 165,
+    "estudiante": 248,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "BENITO JUAREZ",
+    "marca": "TEXCOCO",
+    "entero": 154,
+    "nino_inapam": 77,
+    "estudiante": 77,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CABALLERIZAS",
+    "marca": "TEXCOCO",
+    "entero": 45,
+    "nino_inapam": 23,
+    "estudiante": 37,
+    "maestro": 0
+  },
+  {
+    "clave": "KPX",
+    "destino": "CALPULALPAN",
+    "marca": "TEXCOCO",
+    "entero": 145,
+    "nino_inapam": 73,
+    "estudiante": 73,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CAPILLA",
+    "marca": "TEXCOCO",
+    "entero": 49,
+    "nino_inapam": 25,
+    "estudiante": 37,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CENTRO LAGO",
+    "marca": "TEXCOCO",
+    "entero": 45,
+    "nino_inapam": 23,
+    "estudiante": 37,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CHILCHOTLA",
+    "marca": "TEXCOCO",
+    "entero": 214,
+    "nino_inapam": 107,
+    "estudiante": 107,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CHIMALPA",
+    "marca": "TEXCOCO",
+    "entero": 150,
+    "nino_inapam": 75,
+    "estudiante": 75,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CONTLA",
+    "marca": "TEXCOCO",
+    "entero": 340,
+    "nino_inapam": 170,
+    "estudiante": 170,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CUAULA",
+    "marca": "TEXCOCO",
+    "entero": 114,
+    "nino_inapam": 57,
+    "estudiante": 57,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CUYUACO",
+    "marca": "TEXCOCO",
+    "entero": 318,
+    "nino_inapam": 159,
+    "estudiante": 159,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "EL CARMEN",
+    "marca": "TEXCOCO",
+    "entero": 197,
+    "nino_inapam": 99,
+    "estudiante": 99,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "FRANCISCO VILLA",
+    "marca": "TEXCOCO",
+    "entero": 152,
+    "nino_inapam": 76,
+    "estudiante": 76,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "GPE VICTORIA",
+    "marca": "TEXCOCO",
+    "entero": 212,
+    "nino_inapam": 106,
+    "estudiante": 106,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "HUAMANTLA",
+    "marca": "TEXCOCO",
+    "entero": 193,
+    "nino_inapam": 97,
+    "estudiante": 97,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "HUEYOTLIPAN",
+    "marca": "TEXCOCO",
+    "entero": 170,
+    "nino_inapam": 85,
+    "estudiante": 85,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "KM 14",
+    "marca": "TEXCOCO",
+    "entero": 49,
+    "nino_inapam": 25,
+    "estudiante": 37,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "LA CAPILLA",
+    "marca": "TEXCOCO",
+    "entero": 102,
+    "nino_inapam": 51,
+    "estudiante": 51,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "LA CUCHILLA",
+    "marca": "TEXCOCO",
+    "entero": 28,
+    "nino_inapam": 16,
+    "estudiante": 16,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "LA PIEDRA",
+    "marca": "TEXCOCO",
+    "entero": 49,
+    "nino_inapam": 25,
+    "estudiante": 37,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "LIBRES",
+    "marca": "TEXCOCO",
+    "entero": 318,
+    "nino_inapam": 159,
+    "estudiante": 159,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "LOPEZ MATEOS",
+    "marca": "TEXCOCO",
+    "entero": 169,
+    "nino_inapam": 85,
+    "estudiante": 85,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "MADERO",
+    "marca": "TEXCOCO",
+    "entero": 164,
+    "nino_inapam": 82,
+    "estudiante": 82,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "NABOR CARRILLO",
+    "marca": "TEXCOCO",
+    "entero": 45,
+    "nino_inapam": 23,
+    "estudiante": 37,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "NANACAMILPA",
+    "marca": "TEXCOCO",
+    "entero": 165,
+    "nino_inapam": 83,
+    "estudiante": 83,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "ORIENTAL",
+    "marca": "TEXCOCO",
+    "entero": 199,
+    "nino_inapam": 100,
+    "estudiante": 100,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "OXPANTLA",
+    "marca": "TEXCOCO",
+    "entero": 332,
+    "nino_inapam": 166,
+    "estudiante": 166,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "PERIFERICO",
+    "marca": "TEXCOCO",
+    "entero": 28,
+    "nino_inapam": 16,
+    "estudiante": 16,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "PIEDRAS NEGRAS",
+    "marca": "TEXCOCO",
+    "entero": 51,
+    "nino_inapam": 25,
+    "estudiante": 37,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "RASTRO",
+    "marca": "TEXCOCO",
+    "entero": 49,
+    "nino_inapam": 25,
+    "estudiante": 37,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "RECOBA",
+    "marca": "TEXCOCO",
+    "entero": 169,
+    "nino_inapam": 85,
+    "estudiante": 85,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "SAN ANDRES YAHUITLAPAN",
+    "marca": "TEXCOCO",
+    "entero": 340,
+    "nino_inapam": 170,
+    "estudiante": 170,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "SAN CRISTOBAL",
+    "marca": "TEXCOCO",
+    "entero": 105,
+    "nino_inapam": 53,
+    "estudiante": 53,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "SAN FELIPE",
+    "marca": "TEXCOCO",
+    "entero": 165,
+    "nino_inapam": 83,
+    "estudiante": 83,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "SAN FELIPE SULTIPEC",
+    "marca": "TEXCOCO",
+    "entero": 132,
+    "nino_inapam": 66,
+    "estudiante": 66,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "SAN MIGUEL",
+    "marca": "TEXCOCO",
+    "entero": 318,
+    "nino_inapam": 159,
+    "estudiante": 159,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "SANCTORUM",
+    "marca": "TEXCOCO",
+    "entero": 159,
+    "nino_inapam": 80,
+    "estudiante": 80,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TETELES",
+    "marca": "TEXCOCO",
+    "entero": 330,
+    "nino_inapam": 165,
+    "estudiante": 165,
+    "maestro": 0
+  },
+  {
+    "clave": "TXM",
+    "destino": "TEXCOCO",
+    "marca": "TEXCOCO",
+    "entero": 49,
+    "nino_inapam": 25,
+    "estudiante": 37,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TEZIUTLAN",
+    "marca": "TEXCOCO",
+    "entero": 398,
+    "nino_inapam": 199,
+    "estudiante": 199,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TIRADERO",
+    "marca": "TEXCOCO",
+    "entero": 45,
+    "nino_inapam": 23,
+    "estudiante": 37,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TLAMANCA",
+    "marca": "TEXCOCO",
+    "entero": 340,
+    "nino_inapam": 170,
+    "estudiante": 170,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TLATLAUQUI",
+    "marca": "TEXCOCO",
+    "entero": 330,
+    "nino_inapam": 165,
+    "estudiante": 165,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "VELADORAS",
+    "marca": "TEXCOCO",
+    "entero": 49,
+    "nino_inapam": 25,
+    "estudiante": 37,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "ZACATEPEC",
+    "marca": "TEXCOCO",
+    "entero": 212,
+    "nino_inapam": 106,
+    "estudiante": 106,
+    "maestro": 0
+  },
+  {
+    "clave": "ZAP",
+    "destino": "ZARAGOZA",
+    "marca": "TEXCOCO",
+    "entero": 318,
+    "nino_inapam": 159,
+    "estudiante": 159,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "ZAUTLA",
+    "marca": "TEXCOCO",
+    "entero": 332,
+    "nino_inapam": 166,
+    "estudiante": 166,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CASETA CHALCO",
+    "marca": "SUR",
+    "entero": 28,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "LOS COCOS",
+    "marca": "SUR",
+    "entero": 28,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "ZAPATA",
+    "marca": "SUR",
+    "entero": 29,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "DESVIACION CHALCO",
+    "marca": "SUR",
+    "entero": 29,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "ALFA",
+    "marca": "SUR",
+    "entero": 29,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CEDRAL",
+    "marca": "SUR",
+    "entero": 31,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "SANTO TOMAS",
+    "marca": "SUR",
+    "entero": 39,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "SAN ANTONIO",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "PANOAYA",
+    "marca": "SUR",
+    "entero": 46,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "AMECAMECA",
+    "marca": "SUR",
+    "entero": 46,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "ZOYATZINGO",
+    "marca": "SUR",
+    "entero": 46,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "POPOPARK",
+    "marca": "SUR",
+    "entero": 46,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "DESVIACION TECALCO",
+    "marca": "SUR",
+    "entero": 46,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "DESVIACION OZUMBA",
+    "marca": "SUR",
+    "entero": 46,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "EL COYOTE",
+    "marca": "SUR",
+    "entero": 46,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TEPETLIXPA",
+    "marca": "SUR",
+    "entero": 46,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "NEPANTLA",
+    "marca": "SUR",
+    "entero": 66,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "ASTURIANO",
+    "marca": "SUR",
+    "entero": 66,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "ALBORADA",
+    "marca": "SUR",
+    "entero": 66,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "SAN MIGUEL",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "KM 88",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "DESV YECAPIXTLA",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "PASULCO",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TETELCINGO",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "ABASTOS",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "DEL CAMPO",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "LA PALMA",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CUAUTLIXCO",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "MERCADO NUEVO",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "HOTEL VASCO",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "LA BODEGA CTR",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "CTR",
+    "destino": "CUAUTLA",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "SAN JOSE",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "AGUA HEDIONDA",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "MODULO VIGILANCIA",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CBTIS 76",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "LIBRAMIENTO",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "PARQUE INDUSTRIAL",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TLAYECAC",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "FRAC M MAT",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "AMAYUCA",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TEPEXCO",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CALMECA",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "RIJO",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CUATRO CAMINOS",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "IMP",
+    "destino": "IZUCAR DE MATAMOROS",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CRUCERO DE IZUCAR",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "JONACATEPEC",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "ATOTONILCO",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "BACHILLER 07",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TEPALCINGO",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "AGUA FRIA",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "PALO AMARILLO",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "QUEBRANTADERO",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "AXR",
+    "destino": "AXOCHIAPAN",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "PALO BLANCO",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TLALCUANPICAN",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "HUEHUETLAN",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "SANTA ANA",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CASCALOTE",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CRUZ VERDE",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CHIAUTLA",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "LINDEROS",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CRO. PLATANAR",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CRO. AYOXUXTLA",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "PILCAYA",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "NANCINTLA",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "COACALCO",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "IXCAMILPA",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "BUENA VISTA DE ZAPATA",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "LINDEROS DE SUR",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CRUCERO DE IYUCINGO",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CRO. TECOLAPA",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CRO. TEMALACATZINGO",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TLALIXTLAHUAC",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TEMALACATZINGO",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CRO. XIXILA",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CRO. OCOTITLAN",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CRO. ZACANGO",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "OJG",
+    "destino": "OLINALA",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CRUCERO DE TZICATLAN",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TZICATLAN",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TEOTLALCO",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TLAHUTZINGO",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "JOLALPAN",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TEUTLA",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "HUACHINANTLA",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "MITEPEC",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TEMALAC",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CRO. DE PAPALUTLA",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "COPALILLO",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CRUCERO DE AMATITLAN",
+    "marca": "SUR",
+    "entero": 362,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "MIXQUITLIXCO",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "SAN PABLO ANICANO",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "S. PEDRO YELOIXTLAHUACA",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "PASO HUAMUCHIL",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "GUADALUPE SANTA ANA",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "EL MIRADOR",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "SAN ISIDRO JEGUITAL",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CIRUELOS",
+    "marca": "SUR",
+    "entero": 390,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "FRESNILLO DE TRUJANO",
+    "marca": "SUR",
+    "entero": null,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "MARISCALA",
+    "marca": "SUR",
+    "entero": 426,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TACACHE DE MINA",
+    "marca": "SUR",
+    "entero": 426,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CASETA CHALCO",
+    "marca": "VOLCANES",
+    "entero": 27,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "LOS COCOS",
+    "marca": "VOLCANES",
+    "entero": 27,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "ZAPATA",
+    "marca": "VOLCANES",
+    "entero": 27,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "DESVIACION CHALCO",
+    "marca": "VOLCANES",
+    "entero": 27,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "ALFA",
+    "marca": "VOLCANES",
+    "entero": 27,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CEDRAL",
+    "marca": "VOLCANES",
+    "entero": 28,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "SANTO TOMAS",
+    "marca": "VOLCANES",
+    "entero": 38,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "SAN ANTONIO",
+    "marca": "VOLCANES",
+    "entero": 39,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "PANOAYA",
+    "marca": "VOLCANES",
+    "entero": 41,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "AMECAMECA",
+    "marca": "VOLCANES",
+    "entero": 41,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "ZOYATZINGO",
+    "marca": "VOLCANES",
+    "entero": 42,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "POPOPARK",
+    "marca": "VOLCANES",
+    "entero": 42,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "DESVIACION TECALCO",
+    "marca": "VOLCANES",
+    "entero": 42,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "DESVIACION OZUMBA",
+    "marca": "VOLCANES",
+    "entero": 42,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "EL COYOTE",
+    "marca": "VOLCANES",
+    "entero": 42,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TEPETLIXPA",
+    "marca": "VOLCANES",
+    "entero": 42,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "NEPANTLA",
+    "marca": "VOLCANES",
+    "entero": 64,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "ASTURIANO",
+    "marca": "VOLCANES",
+    "entero": 64,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "ALBORADA",
+    "marca": "VOLCANES",
+    "entero": 64,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "SAN MIGUEL",
+    "marca": "VOLCANES",
+    "entero": 68,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "KM 88",
+    "marca": "VOLCANES",
+    "entero": 68,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "DESV YECAPIXTLA",
+    "marca": "VOLCANES",
+    "entero": 79,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "PASULCO",
+    "marca": "VOLCANES",
+    "entero": 87,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TETELCINGO",
+    "marca": "VOLCANES",
+    "entero": 90,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "ABASTOS",
+    "marca": "VOLCANES",
+    "entero": 90,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "DEL CAMPO",
+    "marca": "VOLCANES",
+    "entero": 93,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "LA PALMA",
+    "marca": "VOLCANES",
+    "entero": 93,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CUAUTLIXCO",
+    "marca": "VOLCANES",
+    "entero": 120,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "MERCADO NUEVO",
+    "marca": "VOLCANES",
+    "entero": 120,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "HOTEL VASCO",
+    "marca": "VOLCANES",
+    "entero": 120,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "LA BODEGA CTR",
+    "marca": "VOLCANES",
+    "entero": 120,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "CTR",
+    "destino": "CUAUTLA",
+    "marca": "VOLCANES",
+    "entero": 120,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "SAN JOSE",
+    "marca": "VOLCANES",
+    "entero": 141,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "AGUA HEDIONDA",
+    "marca": "VOLCANES",
+    "entero": 141,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "MODULO VIGILANCIA",
+    "marca": "VOLCANES",
+    "entero": 141,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CBTIS 76",
+    "marca": "VOLCANES",
+    "entero": 143,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "LIBRAMIENTO",
+    "marca": "VOLCANES",
+    "entero": 148,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "PARQUE INDUSTRIAL",
+    "marca": "VOLCANES",
+    "entero": 150,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TLAYECAC",
+    "marca": "VOLCANES",
+    "entero": 151,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "FRAC M MAT",
+    "marca": "VOLCANES",
+    "entero": 154,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "AMAYUCA",
+    "marca": "VOLCANES",
+    "entero": 176,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TEPEXCO",
+    "marca": "VOLCANES",
+    "entero": 209,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CALMECA",
+    "marca": "VOLCANES",
+    "entero": 224,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "RIJO",
+    "marca": "VOLCANES",
+    "entero": 237,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CUATRO CAMINOS",
+    "marca": "VOLCANES",
+    "entero": 255,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "IMP",
+    "destino": "IZUCAR DE MATAMOROS",
+    "marca": "VOLCANES",
+    "entero": 255,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CRUCERO DE IZUCAR",
+    "marca": "VOLCANES",
+    "entero": 255,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "JONACATEPEC",
+    "marca": "VOLCANES",
+    "entero": 179,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "ATOTONILCO",
+    "marca": "VOLCANES",
+    "entero": 186,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "BACHILLER 07",
+    "marca": "VOLCANES",
+    "entero": 190,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TEPALCINGO",
+    "marca": "VOLCANES",
+    "entero": 200,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "AGUA FRIA",
+    "marca": "VOLCANES",
+    "entero": 204,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "PALO AMARILLO",
+    "marca": "VOLCANES",
+    "entero": 208,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "QUEBRANTADERO",
+    "marca": "VOLCANES",
+    "entero": 214,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "AXR",
+    "destino": "AXOCHIAPAN",
+    "marca": "VOLCANES",
+    "entero": 225,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "PALO BLANCO",
+    "marca": "VOLCANES",
+    "entero": 225,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TLALCUANPICAN",
+    "marca": "VOLCANES",
+    "entero": 228,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "HUEHUETLAN",
+    "marca": "VOLCANES",
+    "entero": 239,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "SANTA ANA",
+    "marca": "VOLCANES",
+    "entero": 239,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CASCALOTE",
+    "marca": "VOLCANES",
+    "entero": 245,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CRUZ VERDE",
+    "marca": "VOLCANES",
+    "entero": 251,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CHIAUTLA",
+    "marca": "VOLCANES",
+    "entero": 253,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "LINDEROS",
+    "marca": "VOLCANES",
+    "entero": 253,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CRO. PLATANAR",
+    "marca": "VOLCANES",
+    "entero": 299,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CRO. AYOXUXTLA",
+    "marca": "VOLCANES",
+    "entero": 299,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "PILCAYA",
+    "marca": "VOLCANES",
+    "entero": 313,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "NANCINTLA",
+    "marca": "VOLCANES",
+    "entero": 321,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "COACALCO",
+    "marca": "VOLCANES",
+    "entero": 351,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "IXCAMILPA",
+    "marca": "VOLCANES",
+    "entero": 356,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "BUENA VISTA DE ZAPATA",
+    "marca": "VOLCANES",
+    "entero": 379,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "LINDEROS DE SUR",
+    "marca": "VOLCANES",
+    "entero": 392,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CRUCERO DE IYUCINGO",
+    "marca": "VOLCANES",
+    "entero": 397,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CRO. TECOLAPA",
+    "marca": "VOLCANES",
+    "entero": 397,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CRO. TEMALACATZINGO",
+    "marca": "VOLCANES",
+    "entero": 411,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TLALIXTLAHUAC",
+    "marca": "VOLCANES",
+    "entero": 429,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TEMALACATZINGO",
+    "marca": "VOLCANES",
+    "entero": 442,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CRO. XIXILA",
+    "marca": "VOLCANES",
+    "entero": 449,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CRO. OCOTITLAN",
+    "marca": "VOLCANES",
+    "entero": 457,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CRO. ZACANGO",
+    "marca": "VOLCANES",
+    "entero": 461,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "OJG",
+    "destino": "OLINALA",
+    "marca": "VOLCANES",
+    "entero": 592,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CRUCERO DE TZICATLAN",
+    "marca": "VOLCANES",
+    "entero": 227,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TZICATLAN",
+    "marca": "VOLCANES",
+    "entero": 231,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TEOTLALCO",
+    "marca": "VOLCANES",
+    "entero": 239,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TLAHUTZINGO",
+    "marca": "VOLCANES",
+    "entero": 251,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "JOLALPAN",
+    "marca": "VOLCANES",
+    "entero": 261,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TEUTLA",
+    "marca": "VOLCANES",
+    "entero": 267,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "HUACHINANTLA",
+    "marca": "VOLCANES",
+    "entero": 268,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "MITEPEC",
+    "marca": "VOLCANES",
+    "entero": 280,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TEMALAC",
+    "marca": "VOLCANES",
+    "entero": 316,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CRO. DE PAPALUTLA",
+    "marca": "VOLCANES",
+    "entero": 324,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "COPALILLO",
+    "marca": "VOLCANES",
+    "entero": 347,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CRUCERO DE AMATITLAN",
+    "marca": "VOLCANES",
+    "entero": 336,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "MIXQUITLIXCO",
+    "marca": "VOLCANES",
+    "entero": 362,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "SAN PABLO ANICANO",
+    "marca": "VOLCANES",
+    "entero": 377,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "S. PEDRO YELOIXTLAHUACA",
+    "marca": "VOLCANES",
+    "entero": 377,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "PASO HUAMUCHIL",
+    "marca": "VOLCANES",
+    "entero": 384,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "GUADALUPE SANTA ANA",
+    "marca": "VOLCANES",
+    "entero": 386,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "EL MIRADOR",
+    "marca": "VOLCANES",
+    "entero": 387,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "SAN ISIDRO JEGUITAL",
+    "marca": "VOLCANES",
+    "entero": 390,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "CIRUELOS",
+    "marca": "VOLCANES",
+    "entero": 390,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "FRESNILLO DE TRUJANO",
+    "marca": "VOLCANES",
+    "entero": 390,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "MARISCALA",
+    "marca": "VOLCANES",
+    "entero": 392,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TACACHE DE MINA",
+    "marca": "VOLCANES",
+    "entero": 397,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "LDP",
+    "destino": "LIBRES",
+    "marca": "AU SIERRA",
+    "entero": 290,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "SAN MIGUEL TENEXTATILOYAN (DE LAS OLLAS)",
+    "marca": "AU SIERRA",
+    "entero": 290,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "ZAP",
+    "destino": "ZARAGOZA",
+    "marca": "AU SIERRA",
+    "entero": 290,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TLATLAUQUITEPEC",
+    "marca": "AU SIERRA",
+    "entero": 290,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "TETELES",
+    "marca": "AU SIERRA",
+    "entero": 260,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "null",
+    "destino": "ATEMPAN",
+    "marca": "AU SIERRA",
+    "entero": 260,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
+  },
+  {
+    "clave": "TEP",
+    "destino": "TEZIUTLAN",
+    "marca": "AU SIERRA",
+    "entero": 280,
+    "nino_inapam": null,
+    "estudiante": null,
+    "maestro": 0
   }
 ]
