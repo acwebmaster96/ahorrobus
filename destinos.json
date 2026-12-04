@@ -1672,15 +1672,15 @@
     "venta_por": ""
   },
   {
-    "clave": "null",
+    "clave": "LHM",
     "destino": "CASETA CHALCO",
     "marca": "VOLCANES",
-    "entero": 27,
-    "nino_inapam": null,
-    "estudiante": null,
-    "maestro": 0,
-    "frecuencia": "",
-    "venta_por": ""
+    "entero": 28,
+    "nino_inapam": 14,
+    "estudiante": 14,
+    "maestro": 21,
+    "venta_por": "AHORROBUS",
+    "frecuencia": "APROXIMADAMENTE CADA 20 MINUTOS POR PUERTA 26"
   },
   {
     "clave": "null",
