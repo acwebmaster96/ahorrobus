@@ -1041,8 +1041,8 @@
     "nino_inapam": null,
     "estudiante": null,
     "maestro": 0,
-    "frecuencia": "",
-    "venta_por": ""
+    "venta_por": "AHORROBUS",
+    "frecuencia": ""
   },
   {
     "clave": "null",
