@@ -723,9 +723,9 @@
     "clave": "CTR",
     "destino": "CUAUTLA",
     "marca": "SUR",
-    "entero": null,
-    "nino_inapam": null,
-    "estudiante": null,
+    "entero": 126,
+    "nino_inapam": 63,
+    "estudiante": 0,
     "maestro": 0
   },
   {
