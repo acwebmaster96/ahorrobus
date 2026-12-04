@@ -2808,12 +2808,10 @@
     "clave": "LDP",
     "destino": "LIBRES",
     "marca": "AU SIERRA",
-    "entero": 290,
-    "nino_inapam": null,
-    "estudiante": null,
-    "maestro": 0,
-    "frecuencia": "",
-    "venta_por": ""
+    "entero": 280,
+    "nino_inapam": 140,
+    "estudiante": 140,
+    "maestro": 0
   },
   {
     "clave": "null",
