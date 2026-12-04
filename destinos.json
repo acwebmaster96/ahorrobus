@@ -132,15 +132,13 @@
     "venta_por": ""
   },
   {
-    "clave": "null",
+    "clave": "NUL",
     "destino": "CUYUACO",
-    "marca": "TEXCOCO",
-    "entero": 318,
-    "nino_inapam": 159,
-    "estudiante": 159,
-    "maestro": 0,
-    "frecuencia": "",
-    "venta_por": ""
+    "marca": "AU SIERRA",
+    "entero": 280,
+    "nino_inapam": 140,
+    "estudiante": 140,
+    "maestro": 0
   },
   {
     "clave": "null",
