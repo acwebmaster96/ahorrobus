@@ -883,12 +883,12 @@
     "clave": "CTR",
     "destino": "CUAUTLA",
     "marca": "SUR",
-    "entero": null,
-    "nino_inapam": null,
+    "entero": 126,
+    "nino_inapam": 63,
     "estudiante": null,
-    "maestro": 0,
-    "frecuencia": "",
-    "venta_por": ""
+    "maestro": 95,
+    "venta_por": "AHORROBUS",
+    "frecuencia": "Cada 20 minutos, servicio combinado con VOLCANES"
   },
   {
     "clave": "null",
