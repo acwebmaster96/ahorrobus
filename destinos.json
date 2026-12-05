@@ -1507,15 +1507,15 @@
     "venta_por": "AHORROBUS"
   },
   {
-    "clave": "",
+    "clave": "KPX",
     "destino": "CALPULALPAN",
     "marca": "TEXCOCO",
     "entero": 145,
     "nino_inapam": 73,
     "estudiante": 73,
-    "maestro": null,
-    "frecuencia": "",
-    "venta_por": "AHORROBUS"
+    "maestro": 0,
+    "venta_por": "AHORROBUS",
+    "frecuencia": ""
   },
   {
     "clave": "",
