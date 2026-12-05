@@ -484,15 +484,15 @@
     "venta_por": "AHORROBUS"
   },
   {
-    "clave": "IMF",
+    "clave": "IMP",
     "destino": "IZUCAR DE MATAMOROS",
     "marca": "SUR",
     "entero": 267,
-    "nino_inapam": 133.5,
-    "estudiante": 133.5,
-    "maestro": 200.25,
-    "frecuencia": "",
-    "venta_por": "AHORROBUS"
+    "nino_inapam": 134,
+    "estudiante": 134,
+    "maestro": 200,
+    "venta_por": "AHORROBUS",
+    "frecuencia": ""
   },
   {
     "clave": "CMP",
