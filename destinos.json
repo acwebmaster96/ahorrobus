@@ -1255,14 +1255,14 @@
   },
   {
     "clave": "DO4",
-    "destino": "DESCIACION OZUMBA",
+    "destino": "DESVIACION OZUMBA",
     "marca": "VOLCANES",
     "entero": 48,
     "nino_inapam": 24,
     "estudiante": 24,
     "maestro": 36,
-    "frecuencia": "",
-    "venta_por": "AHORROBUS"
+    "venta_por": "AHORROBUS",
+    "frecuencia": ""
   },
   {
     "clave": "",
